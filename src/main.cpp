@@ -1,6 +1,7 @@
 #define TINY_GSM_MODEM_A7670
 #define TINY_GSM_DEBUG Serial
 
+#include "config.h"
 #include <TinyGsmClient.h>
 //#include <PubSubClient.h>
 #include <TinyGPS++.h>
@@ -27,12 +28,6 @@
 #define MODEM_PWRKEY_PIN   4
 #define MODEM_RESET_PIN    5
 #define BOARD_POWERON_PIN  12
-
-
-
-
-
-
 
 
 #define ACC_ADDR 0x19
